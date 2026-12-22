@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://marccitus.github.io/babylon-projects/sitemap.xml
+Sitemap: https://babylonprojects.com/sitemap.xml
